@@ -1,1 +1,11 @@
-
+dep_id,provider_team,consumer_team,description,need_by,confirmed_date,on_critical_path,last_checked
+D-101,Platform Integration,Payments Core,Message broker topic provisioned,2026-12-01,2026-11-28,yes,2026-12-02
+D-102,Vendor Ops,Fleet Telematics,Device certification from supplier,2026-12-10,,yes,2026-11-20
+D-103,Data Governance,Clinical Data,Approved data-sharing agreement,2026-11-25,,yes,2026-11-02
+D-104,Security,Freight Booking,Penetration test sign-off,2026-12-08,2026-12-15,no,2026-12-03
+D-105,Procurement,Plant Scheduling,Licence key delivery,2026-12-20,2026-12-01,no,2026-12-03
+D-106,Compliance,Loan Origination,Credit policy reviewer named,2026-11-27,,yes,2026-11-05
+D-107,Supplier Engineering,Vehicle Software,Integration build drop,2026-12-12,,yes,2026-12-02
+D-108,Data Platform,Supply Forecast,Upstream API access,2026-12-01,,yes,2026-12-02
+D-109,Retail Systems,Pricing Engine,Price list master file,2026-12-15,2026-12-14,no,2026-12-04
+D-110,Ops Excellence,Claims Automation,Parallel-run data extract,2026-12-05,2026-12-05,no,2026-12-03
