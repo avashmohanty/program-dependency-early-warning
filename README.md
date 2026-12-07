@@ -1,5 +1,10 @@
 # Late-Surfacing Cross-Team Dependencies: Early-Warning Register
 
+![Sample output](examples/sample_output.png)
+
+Text version: [examples/sample_output.md](examples/sample_output.md)
+
+
 Flags cross-team dependencies that threaten the schedule before they become slips.
 
 ## Problem
